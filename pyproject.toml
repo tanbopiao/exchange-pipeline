@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "exchange-pipeline"
+version = "0.1.0"
+description = "兑换流水线五环算子包：登记-提炼-兑换-分发-回写闭环状态机（规则版）"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "Apache-2.0"}
+authors = [{name = "yuankihengyi"}]
+classifiers = [
+  "Topic :: Scientific/Engineering",
+  "Topic :: Software Development :: Libraries",
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3",
+]
+
+[project.scripts]
+exchange-pipeline = "exchange_pipeline:main"
+
+[tool.setuptools]
+packages = ["exchange_pipeline"]
